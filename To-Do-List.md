@@ -1,0 +1,1 @@
+- Delete Assimp source
